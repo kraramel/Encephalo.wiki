@@ -1,11 +1,23 @@
 # Problème abordé
 
-a remplir 
+à remplir 
 
 # Public visé
 
-a remplir 
+à remplir 
 
 # Sources de données
 
-a remplir 
+à remplir 
+
+# Travaux liés
+
+à remplir 
+
+# Organisation
+
+à remplir 
+
+# Esquisse
+
+à remplir 
