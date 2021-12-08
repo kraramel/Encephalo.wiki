@@ -38,7 +38,7 @@ Seul travail montrant un résultat de visualisation d’électrodes cérébrales
 
 # Organisation
 
-Nous avons mis en place un groupe facebook où nous pouvons rapidement converser. Lié à cela, nous avons un répertoir github afin de centraliser les réalisation. Enfin, nous avons ce document de suivi partagé sous Word. 
+Nous avons mis en place un groupe Facebook où nous pouvons rapidement converser. Lié à cela, nous avons un répertoire Github afin de centraliser les réalisation. Enfin, nous avons ce document de suivi partagé sous Word. 
 
 Nous avons prévu de réaliser 75% du projet durant les vacances de Noël. Pour ce faire, nous avons réparti les tâches, que nous allons précisément définir le premier weekend des vacances de Noël. En ce sens, chacun aura des objectifs spécifiques à atteindre, et nous avons réservé au minimum 3 demi journées durant les vacances de Noël pour mettre en commun notre travail. 
 
